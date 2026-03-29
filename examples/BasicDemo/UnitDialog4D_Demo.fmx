@@ -1,0 +1,547 @@
+object FormDialog4D_Demo: TFormDialog4D_Demo
+  Left = 0
+  Top = 0
+  Caption = 'Dialog4D'
+  ClientHeight = 800
+  ClientWidth = 400
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  OnCreate = FormCreate
+  DesignerMasterStyle = 0
+  object MemoLog: TMemo
+    Touch.InteractiveGestures = [Pan, LongTap, DoubleTap]
+    DataDetectorTypes = []
+    StyledSettings = [Family, Style, FontColor]
+    Align = Client
+    Margins.Left = 5.000000000000000000
+    Margins.Top = 5.000000000000000000
+    Margins.Right = 5.000000000000000000
+    Margins.Bottom = 5.000000000000000000
+    Size.Width = 390.000000000000000000
+    Size.Height = 240.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 3
+    Viewport.Width = 386.000000000000000000
+    Viewport.Height = 236.000000000000000000
+  end
+  object VertScrollBox1: TVertScrollBox
+    Align = Top
+    Margins.Left = 5.000000000000000000
+    Margins.Top = 5.000000000000000000
+    Margins.Right = 5.000000000000000000
+    Margins.Bottom = 5.000000000000000000
+    Position.X = 5.000000000000000000
+    Position.Y = 5.000000000000000000
+    Size.Width = 390.000000000000000000
+    Size.Height = 500.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 5
+    Viewport.Width = 374.000000000000000000
+    Viewport.Height = 500.000000000000000000
+    object ButtonConfirmYesNo: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 50.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      Text = '1.2  Confirmation (Yes / No)'
+      OnClick = ButtonConfirmYesNoClick
+    end
+    object ButtonErrorRetryCancel: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 140.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 3
+      Text = '1.4  Error (Retry / Cancel)'
+      OnClick = ButtonErrorRetryCancelClick
+    end
+    object ButtonInfoOk: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 5.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      Text = '1.1  Information (OK) '#8212' compact sizing'
+      OnClick = ButtonInfoOkClick
+    end
+    object ButtonNoCancelTapOutside: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 185.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 4
+      Text = '1.5  No cancel button '#8212' backdrop blocked'
+      OnClick = ButtonNoCancelTapOutsideClick
+    end
+    object ButtonWarningYesNoCancel: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 95.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 2
+      Text = '1.3  Warning (Yes / No / Cancel)'
+      OnClick = ButtonWarningYesNoCancelClick
+    end
+    object ButtonCustomTheme: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 230.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 5
+      Text = '2.1  Custom theme'
+      OnClick = ButtonCustomThemeClick
+    end
+    object ButtonCyberpunkTheme: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 275.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 24
+      Text = '2.2  Cyberpunk theme'
+      OnClick = ButtonCyberpunkThemeClick
+    end
+    object ButtonJPProvider: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 365.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 7
+      Text = '2.4  Japanese text provider'
+      OnClick = ButtonJPProviderClick
+    end
+    object ButtonRestoreDefaultProvider: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 410.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 26
+      Text = '2.5  Restore default provider (English)'
+      OnClick = ButtonRestoreDefaultProviderClick
+    end
+    object ButtonTreatCloseAsCancel: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 320.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 25
+      Text = '2.3  TreatCloseAsCancel'
+      OnClick = ButtonTreatCloseAsCancelClick
+    end
+    object ButtonEnterDefaultDemo: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 455.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 8
+      Text = '3.1  Enter '#8594' default button'
+      OnClick = ButtonEnterDefaultDemoClick
+    end
+    object ButtonEscCancelDemo: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 500.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 9
+      Text = '3.2  Esc '#8594' cancel button'
+      OnClick = ButtonEscCancelDemoClick
+    end
+    object ButtonEscWithoutCancelDemo: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 545.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 19
+      Text = '3.3  Esc / backdrop '#8594' no-op (no cancel)'
+      OnClick = ButtonEscWithoutCancelDemoClick
+    end
+    object ButtonInvalidDefaultDemo: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 590.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 18
+      Text = '3.4  Invalid default button normalization'
+      OnClick = ButtonInvalidDefaultDemoClick
+    end
+    object ButtonAbortRetryIgnore: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 635.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 12
+      Text = '4.1  Abort / Retry / Ignore'
+      OnClick = ButtonAbortRetryIgnoreClick
+    end
+    object ButtonAllCancel: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 680.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 15
+      Text = '4.2  All / Cancel'
+      OnClick = ButtonAllCancelClick
+    end
+    object ButtonAllNoToAllYesToAll: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 725.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 11
+      Text = '4.3  All / NoToAll / YesToAll / Cancel'
+      OnClick = ButtonAllNoToAllYesToAllClick
+    end
+    object ButtonHelpClose: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 770.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 13
+      Text = '4.4  Help / Close'
+      OnClick = ButtonHelpCloseClick
+    end
+    object ButtonIgnoreClose: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 815.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 14
+      Text = '4.5  Ignore / Close'
+      OnClick = ButtonIgnoreCloseClick
+    end
+    object ButtonQueueDemo: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 860.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 16
+      Text = '5.1  Queue burst '#8212' 6 dialogs'
+      OnClick = ButtonQueueDemoClick
+    end
+    object ButtonTestLongCancel: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 905.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 17
+      Text = '5.2  Long message + scroll stability'
+      OnClick = ButtonTestLongCancelClick
+    end
+    object ButtonThemeSwapDemo: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 950.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 20
+      Text = '5.3  Theme snapshot during queue'
+      OnClick = ButtonThemeSwapDemoClick
+    end
+    object ButtonCloseProgrammatic: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 995.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 27
+      Text = '6.1  Programmatic close after 3 s'
+      OnClick = ButtonCloseProgrammaticClick
+    end
+    object ButtonDialogService4D: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 1040.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 28
+      Text = '7.1  DialogService4D '#8212' drop-in facade'
+      OnClick = ButtonDialogService4DClick
+    end
+    object ButtonAwaitErrorOnMainThread: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 1265.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 23
+      Text = '8.5  EDialog4DAwait '#8212' intentional error'
+      OnClick = ButtonAwaitErrorOnMainThreadClick
+    end
+    object ButtonAwaitOnWorker: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 1085.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 21
+      Text = '8.1  MessageDialogOnWorker '#8212' blocking'
+      OnClick = ButtonAwaitOnWorkerClick
+    end
+    object ButtonAWaitSmart: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 1130.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 22
+      Text = '8.2  MessageDialog '#8212' smart (main thread)'
+      OnClick = ButtonAWaitSmartClick
+    end
+    object ButtonAwaitSmartCallbackOnMain: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 1175.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 29
+      Text = '8.3  MessageDialog '#8212' ACallbackOnMain=True'
+      OnClick = ButtonAwaitSmartCallbackOnMainClick
+    end
+    object ButtonAwaitTimeout: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 1220.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 30
+      Text = '8.4  MessageDialogOnWorker '#8212' timeout (4s)'
+      OnClick = ButtonAwaitTimeoutClick
+    end
+    object ButtonDialogServiceSyncRealityCheck: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Margins.Bottom = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 1310.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 10
+      Text = '9.1  FMX.DialogService sync reality check'
+      OnClick = ButtonDialogServiceSyncRealityCheckClick
+    end
+    object ButtonCustomAllRoles: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Margins.Bottom = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 1445.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 33
+      Text = '10.3  Custom buttons '#8212' all four visual roles'
+      OnClick = ButtonCustomAllRolesClick
+    end
+    object ButtonCustomAwaitWorker: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Margins.Bottom = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 1535.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 35
+      Text = '10.5  Custom buttons '#8212' worker-thread await'
+      OnClick = ButtonCustomAwaitWorkerClick
+    end
+    object ButtonCustomDestructive: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Margins.Bottom = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 1400.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 32
+      Text = '10.2  Custom buttons '#8212' destructive action'
+      OnClick = ButtonCustomDestructiveClick
+    end
+    object ButtonCustomSessionExpiry: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Margins.Bottom = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 1490.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 34
+      Text = '10.4  Custom buttons '#8212' real-world (session)'
+      OnClick = ButtonCustomSessionExpiryClick
+    end
+    object ButtonCustomSimple: TButton
+      Align = Top
+      Margins.Left = 5.000000000000000000
+      Margins.Right = 5.000000000000000000
+      Margins.Bottom = 5.000000000000000000
+      Position.X = 5.000000000000000000
+      Position.Y = 1355.000000000000000000
+      Size.Width = 364.000000000000000000
+      Size.Height = 40.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 31
+      Text = '10.1  Custom buttons '#8212' minimal (2 buttons)'
+      OnClick = ButtonCustomSimpleClick
+    end
+  end
+  object ButtonTelemetryEnable: TButton
+    Align = Top
+    Margins.Left = 50.000000000000000000
+    Margins.Right = 50.000000000000000000
+    Position.X = 50.000000000000000000
+    Position.Y = 510.000000000000000000
+    Size.Width = 300.000000000000000000
+    Size.Height = 40.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 7
+    Text = 'Telemetry: OFF  (click to enable)'
+    OnClick = ButtonTelemetryEnableClick
+  end
+end
